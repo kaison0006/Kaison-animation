@@ -1,0 +1,14 @@
+{
+  "name": "Kai Story Studio",
+  "short_name": "Kai Studio",
+  "description": "Write a script, direct 3D characters and export your own animated movie.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070a1f",
+  "theme_color": "#070a1f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
